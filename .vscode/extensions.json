@@ -3,7 +3,7 @@
     "chakrounanas.turbo-console-log",
     "eg2.vscode-npm-script",
     "esbenp.prettier-vscode",
-    "pflannery.vscode-versionlens",
+    "legalfina.npm-version-lens",
     "yoavbls.pretty-ts-errors"
   ]
 }
